@@ -1,7 +1,7 @@
-FROM python:3.13-alpine3.21
+FROM python:3.15.3-alpine3.25
 
 LABEL maintainer='Luca Gambarino'
-LABEL version='3.13-alpine3.21'
+LABEL version='3.15.3-alpine3.25'
 
 ADD . /code
 WORKDIR /code
